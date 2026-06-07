@@ -1,36 +1,131 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# QA - DEV Automation Studio
+
+QA - DEV Automation Studio is a public portfolio project for designing mock API responses and generating frontend automation test examples from a visual workspace.
+
+The project combines QA criteria, API contract thinking, JSON validation, UI workflows, and Playwright-oriented test generation in a safe browser-based demo.
+
+## Overview
+
+The application includes two main work areas:
+
+- **API Builder:** configure a mock endpoint, edit a JSON response, validate the payload, and generate implementation snippets.
+- **Automation Builder:** choose a common QA scenario, review the test steps, run a visual simulation, and generate a Playwright test example.
+
+All interactions run in the browser. The project does not execute external code, connect to private services, or automate third-party websites.
+
+## Features
+
+- Responsive landing page.
+- Studio workspace available at `/studio`.
+- Mock API route editor.
+- `GET` and `POST` method selection.
+- Editable JSON response body.
+- JSON validation with user-facing feedback.
+- Code generation for `fetch`, `curl`, and Next.js route handlers.
+- Automation scenarios for login and contact-form flows.
+- Playwright test generation.
+- Copy-to-clipboard support.
+- Browser-only request and automation simulation.
+- Clear separation between UI, validation, scenario data, and code generators.
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Zod
+- lucide-react
 
 ## Getting Started
 
-First, run the development server:
+Clone the repository:
+
+```bash
+git clone https://github.com/jesveni2212/QA-DEV-AUTOMATION-STUDIO.git
+cd QA-DEV-AUTOMATION-STUDIO
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the app locally:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```txt
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available Scripts
 
-## Learn More
+```bash
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Starts the local development server.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Creates a production build.
 
-## Deploy on Vercel
+```bash
+npm run start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Starts the production server after building.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+```
+
+Runs the project lint checks.
+
+## Project Structure
+
+```txt
+src/app
+Application routes, layout, global styles, and pages.
+
+src/components
+Reusable UI components.
+
+src/data
+Static content used by the landing page.
+
+src/features/api-builder
+API Builder types, validation, workspace UI, and code generators.
+
+src/features/automation-builder
+Automation scenarios, domain types, and Playwright generator.
+
+src/lib
+Shared helper functions.
+```
+
+## Safety Notes
+
+- No authentication layer is included.
+- No database connection is required.
+- No private keys or environment variables are needed.
+- Generated snippets are examples for review and learning.
+- Simulations are limited to the local browser UI.
+
+## Purpose
+
+This project was built to demonstrate practical QA and frontend development skills in one product experience: API contracts, validation, test-case thinking, UI behavior, and automation-oriented code generation.
+
+## Author
+
+Jesus Venialgo  
+QA Tester and Web Developer from Asuncion, Paraguay.

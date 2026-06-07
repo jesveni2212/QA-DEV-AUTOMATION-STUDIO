@@ -23,6 +23,12 @@
 # misc
 .DS_Store
 *.pem
+AGENTS.md
+CLAUDE.md
+docs/
+src/**/README.md
+.agents/
+.codex/
 
 # debug
 npm-debug.log*
