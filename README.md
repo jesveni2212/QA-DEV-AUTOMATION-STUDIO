@@ -1,34 +1,34 @@
 # QA - DEV Automation Studio
 
-QA - DEV Automation Studio is a public portfolio project for designing mock API responses and generating frontend automation test examples from a visual workspace.
+QA - DEV Automation Studio es un proyecto publico de portfolio para disenar respuestas de APIs mock y generar ejemplos de automatizacion frontend desde un workspace visual.
 
-The project combines QA criteria, API contract thinking, JSON validation, UI workflows, and Playwright-oriented test generation in a safe browser-based demo.
+El proyecto conecta criterios de QA, contratos de API, validacion JSON, flujos de interfaz y generacion de tests orientados a Playwright dentro de una demo segura que corre en el navegador.
 
-## Overview
+## Descripcion General
 
-The application includes two main work areas:
+La aplicacion incluye dos areas principales de trabajo:
 
-- **API Builder:** configure a mock endpoint, edit a JSON response, validate the payload, and generate implementation snippets.
-- **Automation Builder:** choose a common QA scenario, review the test steps, run a visual simulation, and generate a Playwright test example.
+- **API Builder:** permite configurar un endpoint mock, editar una respuesta JSON, validar el payload y generar snippets de implementacion.
+- **Automation Builder:** permite elegir un escenario comun de QA, revisar los pasos del test, ejecutar una simulacion visual y generar un ejemplo de test con Playwright.
 
-All interactions run in the browser. The project does not execute external code, connect to private services, or automate third-party websites.
+Todas las interacciones corren en el navegador. El proyecto no ejecuta codigo externo, no se conecta a servicios privados y no automatiza sitios de terceros.
 
-## Features
+## Funcionalidades
 
-- Responsive landing page.
-- Studio workspace available at `/studio`.
-- Mock API route editor.
-- `GET` and `POST` method selection.
-- Editable JSON response body.
-- JSON validation with user-facing feedback.
-- Code generation for `fetch`, `curl`, and Next.js route handlers.
-- Automation scenarios for login and contact-form flows.
-- Playwright test generation.
-- Copy-to-clipboard support.
-- Browser-only request and automation simulation.
-- Clear separation between UI, validation, scenario data, and code generators.
+- Landing page responsive.
+- Workspace del Studio disponible en `/studio`.
+- Editor de rutas para APIs mock.
+- Selector de metodos `GET` y `POST`.
+- Editor de cuerpo JSON.
+- Validacion JSON con feedback visible.
+- Generacion de codigo para `fetch`, `curl` y route handlers de Next.js.
+- Escenarios de automatizacion para login y formularios de contacto.
+- Generacion de tests Playwright.
+- Accion para copiar codigo al portapapeles.
+- Simulacion de requests y automatizaciones solo en el navegador.
+- Separacion clara entre UI, validacion, datos de escenarios y generadores de codigo.
 
-## Tech Stack
+## Stack Tecnico
 
 - Next.js
 - React
@@ -38,94 +38,94 @@ All interactions run in the browser. The project does not execute external code,
 - Zod
 - lucide-react
 
-## Getting Started
+## Primeros Pasos
 
-Clone the repository:
+Clonar el repositorio:
 
 ```bash
 git clone https://github.com/jesveni2212/QA-DEV-AUTOMATION-STUDIO.git
 cd QA-DEV-AUTOMATION-STUDIO
 ```
 
-Install dependencies:
+Instalar dependencias:
 
 ```bash
 npm install
 ```
 
-Run the development server:
+Ejecutar el servidor de desarrollo:
 
 ```bash
 npm run dev
 ```
 
-Open the app locally:
+Abrir la aplicacion localmente:
 
 ```txt
 http://localhost:3000
 ```
 
-## Available Scripts
+## Scripts Disponibles
 
 ```bash
 npm run dev
 ```
 
-Starts the local development server.
+Inicia el servidor local de desarrollo.
 
 ```bash
 npm run build
 ```
 
-Creates a production build.
+Crea una build de produccion.
 
 ```bash
 npm run start
 ```
 
-Starts the production server after building.
+Inicia el servidor de produccion despues de crear la build.
 
 ```bash
 npm run lint
 ```
 
-Runs the project lint checks.
+Ejecuta las validaciones de lint del proyecto.
 
-## Project Structure
+## Estructura del Proyecto
 
 ```txt
 src/app
-Application routes, layout, global styles, and pages.
+Rutas de la aplicacion, layout, estilos globales y paginas.
 
 src/components
-Reusable UI components.
+Componentes reutilizables de interfaz.
 
 src/data
-Static content used by the landing page.
+Contenido estatico usado por la landing page.
 
 src/features/api-builder
-API Builder types, validation, workspace UI, and code generators.
+Tipos, validacion, interfaz del workspace y generadores de codigo del API Builder.
 
 src/features/automation-builder
-Automation scenarios, domain types, and Playwright generator.
+Escenarios de automatizacion, tipos de dominio y generador Playwright.
 
 src/lib
-Shared helper functions.
+Funciones auxiliares compartidas.
 ```
 
-## Safety Notes
+## Notas de Seguridad
 
-- No authentication layer is included.
-- No database connection is required.
-- No private keys or environment variables are needed.
-- Generated snippets are examples for review and learning.
-- Simulations are limited to the local browser UI.
+- No incluye capa de autenticacion.
+- No requiere conexion a base de datos.
+- No necesita claves privadas ni variables de entorno.
+- Los snippets generados son ejemplos para revision y aprendizaje.
+- Las simulaciones se limitan a la interfaz local del navegador.
 
-## Purpose
+## Proposito
 
-This project was built to demonstrate practical QA and frontend development skills in one product experience: API contracts, validation, test-case thinking, UI behavior, and automation-oriented code generation.
+Este proyecto fue construido para demostrar habilidades practicas de QA y desarrollo frontend en una misma experiencia de producto: contratos de API, validacion, criterio de casos de prueba, comportamiento de UI y generacion de codigo orientado a automatizacion.
 
-## Author
+## Autor
 
 Jesus Venialgo  
-QA Tester and Web Developer from Asuncion, Paraguay.
+QA Tester y Web Developer de Asuncion, Paraguay.
